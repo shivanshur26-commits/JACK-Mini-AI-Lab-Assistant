@@ -1,0 +1,788 @@
+[
+  {
+    "path": ".git/",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": ".gitignore",
+    "status": "RECONSTRUCTED",
+    "source": "Repository layout and data privacy conventions",
+    "notes": "Recovery version, not original."
+  },
+  {
+    "path": ".venv/",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "CHANGELOG.md",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(9).txt, lines 603-702",
+    "notes": ""
+  },
+  {
+    "path": "CONSTITUTION.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "DEVELOPMENT_LOG.md",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(9).txt, lines 452-601",
+    "notes": ""
+  },
+  {
+    "path": "FOUNDER.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "HARDWARE.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "MISSION.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "README.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "RECOVERY.md",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "REQUIREMENTS.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "ROADMAP.json",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(9).txt, lines 791-1002",
+    "notes": ""
+  },
+  {
+    "path": "SECURITY.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "VERSION.json",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(20261216-081236).txt, lines 19-93",
+    "notes": ""
+  },
+  {
+    "path": "VOICE.md",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "assets/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "backups/JACK_Rapid_Demo_20261217_094805.tar.gz",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "backups/JACK_V1_Demo_Final_20261217_113335.tar.gz",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "backups/JACK_V1_Demo_Final_20261217_113335.tar.gz.sha256",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "backups/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "config/__init__.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "config/hardware.json",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(9).txt, lines 142-450",
+    "notes": ""
+  },
+  {
+    "path": "config/online_path_security.py",
+    "status": "RECONSTRUCTED",
+    "source": "Online security path audit references",
+    "notes": "Not original security implementation."
+  },
+  {
+    "path": "config/path_security.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261214-105934).txt, lines 559-860 (302 numbered source lines)",
+    "notes": ""
+  },
+  {
+    "path": "config/process_security.py",
+    "status": "RECONSTRUCTED",
+    "source": "Offline STT audit, process security references",
+    "notes": "Not original security implementation."
+  },
+  {
+    "path": "config/voice.json",
+    "status": "RECOVERED_PATCHED",
+    "source": "Pasted text(20261214-103528).txt, lines 635-936",
+    "notes": "Changed Whisper model to base-q5_1 based on benchmark and final demo report; change inferred, exact final config unavailable."
+  },
+  {
+    "path": "config/voice_config.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "online_stt_binding_audit.txt, lines 1290-1804 (515 numbered source lines)",
+    "notes": "Complete numbered audit; later edits may not be present."
+  },
+  {
+    "path": "core/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "data/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "data/audio_tests/agc_test.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "data/audio_tests/gain_test.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "development/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "diagnostics/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "hardware/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "interface/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "knowledge/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "logs/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "main.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(20261214-103528).txt lines 631-633",
+    "notes": "Was zero lines; actual demo launch is rapid_demo.app."
+  },
+  {
+    "path": "memory/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "models/vosk/README.md",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "models/vosk/vosk-model-small-en-in-0.4/",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "models/vosk/vosk-model-small-hi-0.22/",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "models/whisper/README.md",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "models/whisper/ggml-base-q5_1.bin",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "models/whisper/ggml-tiny-q5_1.bin",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "models/whisper/ggml-tiny.bin",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "network/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "personality/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "rapid_demo/__init__.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "rapid_demo/app.py",
+    "status": "RECONSTRUCTED",
+    "source": "GUI integration patches, RP-13 test logs, power visibility logs, report",
+    "notes": "GUI reconstructed; not original app.py."
+  },
+  {
+    "path": "rapid_demo/app_gui_backup.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "rapid_demo/app_power_backup.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "rapid_demo/camera_controller.py",
+    "status": "RECOVERED_PATCHED",
+    "source": "Full cat output and camera-window patch in chat",
+    "notes": "Documented 1024x600 borderless preview, topmost, focus, after callback applied."
+  },
+  {
+    "path": "rapid_demo/camera_controller_backup.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "rapid_demo/power_monitor.py",
+    "status": "PARTIALLY_RECOVERED",
+    "source": "User cat heredoc (complete class, truncated CLI)",
+    "notes": "CLI loop reconstructed."
+  },
+  {
+    "path": "rapid_demo/response_engine.py",
+    "status": "RECONSTRUCTED",
+    "source": "Demo transcript and supported questions",
+    "notes": "Known response strings preserved; other text reconstructed."
+  },
+  {
+    "path": "rapid_demo/voice_controller.py",
+    "status": "RECONSTRUCTED",
+    "source": "Beginning of heredoc, imports, user terminal outputs",
+    "notes": "Voice worker reconstructed."
+  },
+  {
+    "path": "recovery/JACK.desktop",
+    "status": "RECONSTRUCTED",
+    "source": "Launch guidance and report",
+    "notes": "Desktop launcher recreated."
+  },
+  {
+    "path": "recovery/SHA256SUMS",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "Digests for all other archived files."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_AutoLayout.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_AutoLayout.py",
+    "notes": "Fusion CAD tooling; not Pi runtime."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_AutoLayout/JACK_AutoLayout.manifest",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_AutoLayout.zip::JACK_AutoLayout/JACK_AutoLayout.manifest",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_AutoLayout/JACK_AutoLayout.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_AutoLayout.zip::JACK_AutoLayout/JACK_AutoLayout.py",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_AutoLayout_corrected.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_AutoLayout_corrected.py",
+    "notes": "Fusion CAD tooling; not Pi runtime."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_CameraMount_V5/JACK_CameraMount_V5.manifest",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_CameraMount_V5.zip::JACK_CameraMount_V5/JACK_CameraMount_V5.manifest",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_CameraMount_V5/JACK_CameraMount_V5.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_CameraMount_V5.zip::JACK_CameraMount_V5/JACK_CameraMount_V5.py",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_Camera_V4/JACK_Camera_V4.manifest",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_Camera_V4.zip::JACK_Camera_V4/JACK_Camera_V4.manifest",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_Camera_V4/JACK_Camera_V4.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_Camera_V4.zip::JACK_Camera_V4/JACK_Camera_V4.py",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_PiMount/JACK_PiMount.manifest",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_PiMount.zip::JACK_PiMount/JACK_PiMount.manifest",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_PiMount/JACK_PiMount.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_PiMount.zip::JACK_PiMount/JACK_PiMount.py",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_PiMount_V2/JACK_PiMount_V2.manifest",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_PiMount_V2.zip::JACK_PiMount_V2/JACK_PiMount_V2.manifest",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/cad_tools/JACK_PiMount_V2/JACK_PiMount_V2.py",
+    "status": "EXACT_ATTACHMENT",
+    "source": "JACK_PiMount_V2.zip::JACK_PiMount_V2/JACK_PiMount_V2.py",
+    "notes": "Original Fusion tooling; archived separately."
+  },
+  {
+    "path": "recovery/evidence/hybrid_stt_methods.txt",
+    "status": "RECOVERED_FRAGMENT",
+    "source": "Pasted text(20261214-103528).txt, lines 479-629",
+    "notes": ""
+  },
+  {
+    "path": "recovery/evidence/latest_offline_stt_methods.txt",
+    "status": "RECOVERED_FRAGMENT",
+    "source": "Pasted text(20261217-032428).txt, lines 132-256",
+    "notes": ""
+  },
+  {
+    "path": "recovery/evidence/wake_word_constructor.txt",
+    "status": "RECOVERED_FRAGMENT",
+    "source": "Pasted text(20261217-032428).txt, lines 257-305",
+    "notes": ""
+  },
+  {
+    "path": "recovery/historical/azure_quota_earlier.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "online_stt_binding_audit.txt, lines 905-1288 (384 numbered source lines)",
+    "notes": ""
+  },
+  {
+    "path": "recovery/historical/offline_stt_before_binding.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(20261214-105934).txt, lines 25-557 (533 numbered source lines)",
+    "notes": ""
+  },
+  {
+    "path": "recovery/historical/voice_1.0.3.json",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "Pasted text(20261214-103528).txt, lines 635-936",
+    "notes": "Unmodified earlier configuration."
+  },
+  {
+    "path": "recovery/manifest.json",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "recovery/openwakeword-models.sha256",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "ONNX model acquisition output",
+    "notes": "Four exact logged hashes. Models themselves not included."
+  },
+  {
+    "path": "recovery/requirements-wakeword-lab.txt",
+    "status": "RECONSTRUCTED",
+    "source": "Isolated Pi ONNX lab logs",
+    "notes": "Separate environment only; TFLite unavailable."
+  },
+  {
+    "path": "recovery/system-dependencies.txt",
+    "status": "RECONSTRUCTED",
+    "source": "Raspberry Pi setup logs",
+    "notes": "Derived system package list."
+  },
+  {
+    "path": "recovery/validation.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "recovery/windows_training/requirements.txt",
+    "status": "RECONSTRUCTED",
+    "source": "Windows training package logs",
+    "notes": "Separate environment only."
+  },
+  {
+    "path": "recovery/windows_training/scripts/verify_core.py",
+    "status": "PARTIALLY_RECOVERED",
+    "source": "Complete PowerShell here-string in chat",
+    "notes": "Same computation/checks, formatting condensed."
+  },
+  {
+    "path": "recovery/windows_training/scripts/verify_onnx.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-220158).txt lines 58-240",
+    "notes": ""
+  },
+  {
+    "path": "recovery/windows_training/scripts/verify_torch.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-220833).txt lines 85-351",
+    "notes": ""
+  },
+  {
+    "path": "recovery/windows_training/scripts/verify_torch_export.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-221112).txt lines 23-354",
+    "notes": ""
+  },
+  {
+    "path": "requirements.txt",
+    "status": "RECONSTRUCTED",
+    "source": "Original Pi installed dependency records",
+    "notes": "Not exact lockfile."
+  },
+  {
+    "path": "security/README.recovery.txt",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "start_jack.sh",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "JACK_V1_Project_Report_Updated.pdf launch script",
+    "notes": "Executable mode preserved by ZIP."
+  },
+  {
+    "path": "tests/__init__.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "tests/test_audio_resampler.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_audio_stream.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_audio_stream_concurrency.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_audio_stream_race.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_azure_https.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_azure_quota.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-075153).txt, lines 483-773",
+    "notes": ""
+  },
+  {
+    "path": "tests/test_azure_quota_security.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_azure_transport.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_hybrid_edge_cases.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_hybrid_security.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_hybrid_stt.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_microphone_config.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_offline_stt_config.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_online_integration.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_online_path_security.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_online_stt.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_path_security.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_private_temp_parent.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_process_security.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_recovery_smoke.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "tests/test_voice_runtime.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_wake_word.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/test_whisper_process_integration.py",
+    "status": "MISSING",
+    "source": "Pi repository listings and terminal test references",
+    "notes": "Original full test source not recoverable."
+  },
+  {
+    "path": "tests/verify_offline_runtime.py",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "vision/__init__.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "vision/camera.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261217-032428).txt, lines 306-404",
+    "notes": ""
+  },
+  {
+    "path": "voice/__init__.py",
+    "status": "NEW_RECOVERY_METADATA",
+    "source": "Recovery package generation",
+    "notes": "New support file, package marker, or documentation; not original."
+  },
+  {
+    "path": "voice/audio_resampler.py",
+    "status": "RECONSTRUCTED",
+    "source": "Documented 48/16 kHz and version 0.1.0",
+    "notes": "New resampling implementation."
+  },
+  {
+    "path": "voice/audio_stream.py",
+    "status": "RECONSTRUCTED",
+    "source": "Method list and 20 ms/960\u2192320/queue10 configuration, 0.2.1",
+    "notes": "New stream ownership/concurrency implementation; original tests missing."
+  },
+  {
+    "path": "voice/azure_quota.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-075153).txt, lines 5-481",
+    "notes": "Latest full cat output includes bound settings and quota security."
+  },
+  {
+    "path": "voice/azure_transport.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "online_stt_binding_audit.txt, lines 432-903 (472 numbered source lines)",
+    "notes": "Complete numbered audit; later edits may not be present."
+  },
+  {
+    "path": "voice/hybrid_stt.py",
+    "status": "PARTIALLY_RECOVERED",
+    "source": "Printed methods in Dec 16\u201317 logs",
+    "notes": "Constructor and routing reconstructed; printed methods retained."
+  },
+  {
+    "path": "voice/microphone.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261216-082315).txt, lines 61-415",
+    "notes": ""
+  },
+  {
+    "path": "voice/offline_stt.py",
+    "status": "PARTIALLY_RECOVERED",
+    "source": "Earlier audit + latest printed transcribe_pcm and _recognize_whisper methods",
+    "notes": "Path bindings and constructor reconstructed; earlier source preserved."
+  },
+  {
+    "path": "voice/online_stt.py",
+    "status": "RECOVERED_EARLIER_SNAPSHOT",
+    "source": "online_stt_binding_audit.txt, lines 2-430 (429 numbered source lines)",
+    "notes": "Complete numbered audit; later edits may not be present."
+  },
+  {
+    "path": "voice/runtime.py",
+    "status": "RECOVERED_TRANSCRIPT",
+    "source": "Pasted text(20261217-032428).txt, lines 12-131",
+    "notes": ""
+  },
+  {
+    "path": "voice/wake_word.py",
+    "status": "PARTIALLY_RECOVERED",
+    "source": "Constructor/signature excerpt, grammar comparison, independent validation",
+    "notes": "Remaining methods reconstructed. Actual final settings unknown."
+  },
+  {
+    "path": "~/.config/jack/gemini.key",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  },
+  {
+    "path": "~/jack-tools/whisper.cpp/build/bin/whisper-cli",
+    "status": "MISSING",
+    "source": "Conversation / repository / installation records",
+    "notes": "Not available or intentionally excluded (credentials, binaries, generated environment)."
+  }
+]

@@ -1,0 +1,30 @@
+test_01_initial_status (test_azure_quota.TestAzureQuotaManager.test_01_initial_status) ... ok
+test_02_benchmark_import (test_azure_quota.TestAzureQuotaManager.test_02_benchmark_import) ... ok
+test_03_duplicate_import (test_azure_quota.TestAzureQuotaManager.test_03_duplicate_import) ... ok
+test_04_reservation (test_azure_quota.TestAzureQuotaManager.test_04_reservation) ... ok
+test_05_persistence (test_azure_quota.TestAzureQuotaManager.test_05_persistence) ... ok
+test_06_duplicate_request (test_azure_quota.TestAzureQuotaManager.test_06_duplicate_request) ... ok
+test_07_invalid_duration (test_azure_quota.TestAzureQuotaManager.test_07_invalid_duration) ... ok
+test_08_quota_limit (test_azure_quota.TestAzureQuotaManager.test_08_quota_limit) ... ok
+test_09_missing_benchmark_import (test_azure_quota.TestAzureQuotaManager.test_09_missing_benchmark_import) ... ok
+test_10_invalid_benchmark_ledger (test_azure_quota.TestAzureQuotaManager.test_10_invalid_benchmark_ledger) ... ok
+test_11_monthly_separation (test_azure_quota.TestAzureQuotaManager.test_11_monthly_separation) ... ok
+test_12_insecure_permissions (test_azure_quota.TestAzureQuotaManager.test_12_insecure_permissions) ... ok
+test_13_concurrent_reservations (test_azure_quota.TestAzureQuotaManager.test_13_concurrent_reservations) ... ok
+test_14_missing_database (test_azure_quota.TestAzureQuotaManager.test_14_missing_database) ... ok
+test_15_fractional_duration (test_azure_quota.TestAzureQuotaManager.test_15_fractional_duration) ... ok
+test_documented_answers (test_recovery_smoke.RecoverySmokeTests.test_documented_answers) ... ok
+test_resampler (test_recovery_smoke.RecoverySmokeTests.test_resampler) ... ok
+test_settings (test_recovery_smoke.RecoverySmokeTests.test_settings) ... ok
+test_split_phase (test_recovery_smoke.RecoverySmokeTests.test_split_phase) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.165s
+
+OK
+
+Python syntax: 41 files passed
+JSON parse: 6 files passed
+Validation host: Python 3.12.16 x86_64
+Hardware, actual speech models, native Pi packages, GUI, cloud and original missing tests: NOT VALIDATED
+Launcher bash syntax: PASS
