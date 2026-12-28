@@ -4,6 +4,15 @@
 
 J.A.C.K. V1.0 is a stationary, offline-first lab assistant prototype developed to explore accessible interaction on a compact embedded computing platform. The physical demonstration integrates a touchscreen interface, camera, offline speech input and rule-based responses in a custom acrylic enclosure.
 
+## Software — source recovery edition (28 December 2026)
+
+- [Download the source recovery ZIP](JACK_V1.0_Source_Recovery.zip) — 84 files, preserving the application folder structure (rapid_demo, voice, vision, config, tests and supporting materials).
+- [Recovery and setup guide](SOURCE_RECOVERY.md) — prerequisites, startup instructions and limitations.
+- [Per-file provenance manifest](SOURCE_RECOVERY_MANIFEST.json) — identifies transcript-recovered, earlier, patched, reconstructed and missing files.
+- [Validation results](SOURCE_RECOVERY_VALIDATION.txt) — 19 non-hardware tests passed. Python and JSON syntax, launcher syntax and archive integrity were checked.
+
+**Important:** This edition combines recovered source and reconstructed modules. It is not the byte-identical original Raspberry Pi backup or a hardware-validated release. The original demo's hardware results are historical; actual camera, microphone, speech models, display and sensor operation must be retested on the Pi. Models and credentials are excluded; online/cloud services should remain disabled. Extract into a separate staging directory and follow the setup guide before running.
+
 ## Explore the project
 
 | File | Contents |
@@ -40,7 +49,7 @@ J.A.C.K. V1.0 is a stationary, offline-first lab assistant prototype developed t
 
 ## System architecture
 
-Microphone → offline speech recognition → rule-based response logic → touchscreen interface. Camera → Picamera2 → live preview. INA219 → power telemetry. These functions are integrated on the Raspberry Pi.
+Microphone → offline speech recognition → rule-based response logic → touchscreen interface. Camera → Picamera2 → live preview. INA219 → power telemetry. These functions were integrated on the Raspberry Pi in the original demonstration.
 
 ## Development roadmap
 
@@ -52,7 +61,7 @@ Microphone → offline speech recognition → rule-based response logic → touc
 
 ## Repository status
 
-This repository contains recovered project documentation, mechanical design files and the CAD automation script. The original Raspberry Pi application source, models and test recordings are not yet published here. The offline rule-based demo is not a general AI assistant; full autonomous interaction, speech output and robotic-arm control remain future goals. The report and presentation are public portfolio editions of the original academic materials.
+Project documentation, mechanical design files, CAD automation and a downloadable software recovery edition are available. The exact original final Pi backup is still unavailable. The offline rule-based demo is not a general AI assistant; full autonomous interaction, speech output and robotic-arm control remain future goals. The report and presentation are public portfolio editions of the original academic materials.
 
 ## Author
 
